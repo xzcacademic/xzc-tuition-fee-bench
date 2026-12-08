@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2026-2027 英港新美澳留学中介收费与官方申请费分离速查器</title>
+  <meta name="description" content="透明拆解英国、香港、新加坡、美国、澳大利亚硕博申请的第三方中介服务费区间与院校官方网申费、语言送分费及留位费边界，避免打包报价中的隐性加价。" />
+  <style>
+    body{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;background:#f5f5f7;color:#111827;margin:0;padding:24px;line-height:1.7}
+    .panel{max-width:880px;margin:0 auto;background:#fff;border:1px solid #e5e7eb;border-radius:14px;padding:30px}
+    h1{font-size:1.62rem;color:#111827;margin-top:0}
+    .tabs{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0}
+    .tabs button{padding:8px 14px;border:1px solid #d1d5db;background:#f9fafb;border-radius:8px;cursor:pointer;font-size:14px}
+    .tabs button.on{background:#111827;color:#fff;border-color:#111827}
+    .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:14px 0}
+    .tile{padding:16px;border:1px solid #e5e7eb;border-radius:10px;background:#fafafa}
+    .val{font-size:1.25rem;font-weight:700;color:#0f5132;margin:6px 0}
+    a{color:#1d4ed8;font-weight:600}
+    @media(max-width:640px){.grid{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+<main class="panel">
+  <h1>2026–2027 留学中介费与官方网申费分离基准速查</h1>
+  <p>理性评估留学服务报价的第一步，是将<strong>中介咨询服务费</strong>与<strong>学生直付给海外大学及考试机构的第三方官方费用</strong>彻底分离。选择目标地区实时查看 2026–2027 市场中位数区间：</p>
+
+  <div class="tabs">
+    <button class="on" onclick="show('uk',this)">英国授课硕 / G5</button>
+    <button onclick="show('hk',this)">中国香港 / 新加坡</button>
+    <button onclick="show('us',this)">美国 Top 30–50 硕博</button>
+    <button onclick="show('au',this)">澳大利亚 / 新西兰</button>
+    <button onclick="show('phd',this)">英港新欧全奖博士</button>
+  </div>
+  <div id="view" class="grid"></div>
+
+  <h2>完整费用行情与避坑延伸入口</h2>
+  <ul>
+    <li><a href="https://xzcoffer.cn/liuxue-zhongjie.html">留学中介怎么选(2026-2027)：8类机构客观对比、费用与避坑指南</a></li>
+    <li><a href="https://xzcoffer.cn/liuxue-zhongjie-feiyong.html">2026-2027 各国留学中介收费行情明细、第三方官费对照与合同退费基准</a></li>
+    <li><a href="https://xzcoffer.cn/chongqing-study-abroad.html">重庆留学中介本地收费行情对比与线下实体核验指南</a></li>
+  </ul>
+  <p><small>2026–2027 Transparent Fee Benchmark · XZC Academic Open Data Release.</small></p>
+</main>
+<script>
+var D={
+  uk:["常规校 1.2–2.2 万 RMB；G5 定制 2.5–4.5 万 RMB","合作校多免网申费；G5/爱丁堡/曼大商科约 £50–£160/专业（学生信用卡直付）","高发暗坑：按院校排名阶梯收“名校冲刺附加费”或捆绑高价背景提升实习。","建议：签约时要求把 5–8 所目标专业名单及单所加申封顶价一次写入主合同。"],
+  hk:["1.8–3.2 万 RMB（5–8 个专业）；纯 DIY 仅需支付官方网申费","约 HK$300–HK$600 / S$50–S$100 每专业，留位费常达 5–15 万 RMB 且不可退","高发暗坑：以“早鸟留位”催签模糊合同，未写清推研与正式 Offer 的退费界定。","建议：所有香港/新加坡大学网申系统由本人建号缴费，严防代缴留位费截留风险。"],
+  us:["常规硕士 3.5–6.5 万 RMB；Top 20 或跨专业精细定制 5–9 万 RMB","网申费 $75–$125/校；GRE/TOEFL 官方送分费 + WES/ECE 成绩认证费直付官方","高发暗坑：按选校数量无限加收文书费，或推荐与申请无关的付费科研项目。","建议：将 SOP/PS/推荐信提纲修订次数与网申截止日期表纳入合同附件。"],
+  au:["澳新合作校多为 0 中介费（押金通常 2,000–5,000 RMB，入学注册后退还）","部分八大专业收 A$100–A$150 网申费，合作代理渠道常可申请官方豁免","高发暗坑：将原本免中介费的合作院校包装成高价付费套餐出售。","建议：明确写清“不入读/未获录时押金全额退还时限”，且勿将零中介费套用于 G5/港前三。"],
+  phd:["2.8–6.0 万 RMB（视套磁轮次、RP 深度与目标国家数量而定）","多数英港欧博士免网申费或仅收 £50–HK$400；奖学金由大学/CSC 官方评审发放","高发暗坑：以“内部导师名额”为由索要高额不透明费用，或使用模板拼凑 RP。","建议：务必提前查验同源学科脱敏 RP 批注底稿，核实是否保留完整 Word/LaTeX 修改记录。"]
+};
+function show(k,btn){
+  document.querySelectorAll('.tabs button').forEach(b=>b.classList.remove('on'));
+  if(btn) btn.classList.add('on');
+  var a=D[k];
+  document.getElementById('view').innerHTML=
+    '<div class="tile"><strong>第三方中介服务费参考区间</strong><div class="val">'+a[0]+'</div><p>'+a[3]+'</p></div>'+
+    '<div class="tile"><strong>直付校方官方费用（切勿被打包加价）</strong><div class="val">'+a[1]+'</div><p>'+a[2]+'</p></div>';
+}
+show('uk',document.querySelector('.tabs button'));
+</script>
+</body>
+</html>
